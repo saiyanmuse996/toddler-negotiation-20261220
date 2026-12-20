@@ -8,6 +8,9 @@ sock who also needs a goodnight — lands on the final words.
 
 import os
 
+# 80 of the 120 characters the gate allows; one line, no second line.
+# Runner-up was peas rolling away so they do not want to be eaten; the
+# lonely sock is the fresher picture and sounds more like a real stall.
 ENTRY = "Mama, I'll go to bed after water, a hug, and saying goodnight to my lonely sock."
 
 assert 1 <= len(ENTRY) <= 120, len(ENTRY)
